@@ -22,4 +22,4 @@ Version digital en pdf del escrito “Introducción a la Bioinformática con un 
 ## Fecha:
 **Fecha de creación:** octubre de 2026
 
-**Ultima actualización:** 17 de noviembre de 2026
+**Ultima actualización:** 30 de noviembre de 2026
