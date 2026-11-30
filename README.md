@@ -1,5 +1,5 @@
 # Material-de-apoyo-IBEC
-Material de apoyo necesario para seguir los ejemplos y ejercicios del escrito “Introducción a la Bioinformática con un Enfoque Clínico"
+Material de apoyo necesario para seguir los ejemplos y ejercicios del escrito “Introducción a la Bioinformática con un Enfoque Clínico".
 
 ## Contenido
 Archivos sin formato que contienen secuencias para realizar los ejercicios y ejemplos del escrito *Introducción a la Bioinformática con un Enfoque Clínico*:
@@ -13,6 +13,8 @@ Archivos sin formato que contienen secuencias para realizar los ejercicios y eje
 
 Archivos de salida para visualizar los resultados de ejercicios y ejemplos del escrito *Introducción a la Bioinformática con un Enfoque Clínico*:
   * msa_pax6_mview.out
+
+Version digital en pdf del escrito “Introducción a la Bioinformática con un Enfoque Clínico".
 
 ## Autor
 **Creado por:** Ana Laura (Robin) Pérez Juárez con apoyo del Dr. Augusto Cesar Poot Hernández y de la Dra. Maritere Domínguez Rojas y con el apoyo de la Unidad de Bioinformática del IFC, UNAM.
